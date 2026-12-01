@@ -1,0 +1,17 @@
+# Longer straight-line route for visually demonstrating simulated locomotion.
+# Coordinates are offsets from the mission-start pose because the launch enables
+# anchor_to_start. The original short checkpoints.yaml remains the quick smoke test.
+frame_id: map
+checkpoints:
+  - id: VISUAL_001
+    x: 1.0
+    y: 0.0
+    yaw: 0.0
+  - id: VISUAL_002
+    x: 2.0
+    y: 0.0
+    yaw: 0.0
+  - id: VISUAL_003
+    x: 3.0
+    y: 0.0
+    yaw: 0.0
